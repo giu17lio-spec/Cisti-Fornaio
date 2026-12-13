@@ -1,0 +1,6 @@
+{
+  "name": "Cisti Fornaio – Teatro delle Ombre & Cronache Segrete",
+  "description": "Sito teatrale interattivo ispirato alla novella di Giovanni Boccaccio (Decameron, VI, 2) per uno spettacolo scolastico di teatro delle ombre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
